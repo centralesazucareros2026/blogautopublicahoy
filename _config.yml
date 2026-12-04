@@ -1,0 +1,18 @@
+title: Cubanos Exitosos en el Mundo
+description: Historias reales, cultura y curiosidades de Cuba.
+url: https://blog.cubanosexitosos.com
+baseurl: ""
+lang: es
+timezone: America/New_York
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude: [README.md, plantillas]
