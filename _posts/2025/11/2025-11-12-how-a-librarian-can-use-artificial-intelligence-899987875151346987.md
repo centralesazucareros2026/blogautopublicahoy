@@ -1,0 +1,21 @@
+---
+layout: post
+title: Cómo un bibliotecario puede usar inteligencia artificial
+date: '2025-11-12T01:55:00.001Z'
+author: Pedroso Publishing Company LLC
+tags: []
+---
+
+### Cómo un bibliotecario puede usar inteligencia artificial
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitbl7clTdHzYgHleE__RNwwwnANWqy0K6HkpXNq5JWBnkHyqiqjKXvd-jV1eMFJ7lqTJzEWhWHK3rCwtfRHV3gH73B-xeZ6Dmgo5MmDdS7kNZcOiNa_UFHGWyHKz99qX6ggyf6mcsIp3GLp23f3SjxJWY1JyWpoDZIFvhcNylwA07sOftfCaB2m8xBnIg/w640-h426/ChatGPT%20Image%20Nov%2011,%202025,%2008_54_09%20PM.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitbl7clTdHzYgHleE__RNwwwnANWqy0K6HkpXNq5JWBnkHyqiqjKXvd-jV1eMFJ7lqTJzEWhWHK3rCwtfRHV3gH73B-xeZ6Dmgo5MmDdS7kNZcOiNa_UFHGWyHKz99qX6ggyf6mcsIp3GLp23f3SjxJWY1JyWpoDZIFvhcNylwA07sOftfCaB2m8xBnIg/s1536/ChatGPT%20Image%20Nov%2011,%202025,%2008_54_09%20PM.png)
+
+Por siglos, [bibliotecarios](https://www.google.com/search?ved=1t:260882&q=librarians&bbid=8703823343020750868&bpid=899987875151346987) han sido los guardianes del conocimiento, el puente entre la información y los lectores. Esa misión no ha cambiado, pero las herramientas tienen. [Inteligencia artificial](https://www.google.com/search?ved=1t:260882&q=define+artificial+intelligence&bbid=8703823343020750868&bpid=899987875151346987) no reemplaza la vocación del bibliotecario **expandidas** es. Nos permite organizar, descubrir y compartir el conocimiento más rápido y más precisamente que nunca. Si [imprenta](https://www.google.com/search?ved=1t:260882&q=printing+press+democratization+of+knowledge&bbid=8703823343020750868&bpid=899987875151346987) lectura demócrata, [AI](https://www.google.com/search?ved=1t:260882&q=AI+in+libraries&bbid=8703823343020750868&bpid=899987875151346987) puede democratizar la comprensión digital.
+
+Un bibliotecario puede utilizar AI para **describir, clasificar y contextualizar** colecciones con profundidad reservadas para años de beca. Los algoritmos pueden identificar patrones en archivos, traducir [metadatos](https://www.google.com/search?ved=1t:260882&q=define+metadata&bbid=8703823343020750868&bpid=899987875151346987), y volver a conectar documentos olvidados con la investigación contemporánea. Sin embargo, es el juicio del bibliotecario lo que da sentido a esas conexiones—AI encuentra patrones, pero sólo los humanos saben cuáles son realmente importantes.
+
+AI también puede servir como **puente educativo**. [Auxiliares inteligentes](https://www.google.com/search?ved=1t:260882&q=intelligent+assistants+in+libraries&bbid=8703823343020750868&bpid=899987875151346987) puede ayudar a los clientes a buscar más eficazmente, evaluar fuentes y construir [habilidades de pensamiento crítico](https://www.google.com/search?ved=1t:260882&q=how+to+develop+critical+thinking+skills&bbid=8703823343020750868&bpid=899987875151346987). El bibliotecario se convierte no sólo en un custodio de libros sino en un mentor [alfabetización](https://www.google.com/search?ved=1t:260882&q=define+information+literacy&bbid=8703823343020750868&bpid=899987875151346987). Prácticamente utilizado, AI convierte las bibliotecas en sistemas vivos donde el conocimiento es dinámico, interactivo e inmediato.
+
+También ofrece nuevas formas de **preservar la memoria**Miles de documentos históricos, grabaciones y fotografías corren el riesgo de perderse. Con herramientas de IA, podemos restaurar textos dañados, mejorar las imágenes históricas y generar descripciones detalladas que hacen que los archivos sean buscables. No es sólo tecnología, es [preservación cultural](https://www.google.com/search?ved=1t:260882&q=libraries+cultural+preservation&bbid=8703823343020750868&bpid=899987875151346987) renacer.
+
+En última instancia, AI no redefine lo que significa ser bibliotecario; lo reafirma. El corazón de la bibliotecaria no es el almacenamiento de datos, sino el **[curación de significado](https://www.google.com/search?ved=1t:260882&q=curation+of+meaning+librarianship&bbid=8703823343020750868&bpid=899987875151346987)**. El futuro de las bibliotecas no pertenece a las máquinas que nos sustituyen, sino a los humanos que colaboran con ellos, por lo que el conocimiento puede viajar más, más claro y más humano que nunca.
