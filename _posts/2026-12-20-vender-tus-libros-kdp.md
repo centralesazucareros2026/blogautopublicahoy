@@ -3,8 +3,9 @@ layout: post
 title: "La verdad incómoda: ¿Por qué realmente no se venden tus libros en Amazon KDP?"
 date: 2026-12-20
 author: Daniel Motola-Pedroso
+image: /assets/images/laverdadincomodaporque.webp
 excerpt: "Descubre por qué tus libros no venden en Amazon KDP y cómo identificar los errores que impiden que tu catálogo genere ventas."
-cover: /assets/images/laverdadincomodaporque.webp
+
 ---
 
 
