@@ -25,7 +25,7 @@ El autor promedio sufre de lo que llamamos la  "ceguera del autor" . Es difícil
 2.- Validación de Product-Market Fit:  En lugar de escribir lo que le apetece y luego buscar a quién vendérselo, el estratega asegura que la  razón real  de la compra exista antes de escribir la primera palabra.
 3.- Optimización de Metadatos Estratégicos:  No se trata de llenar campos de texto, sino de construir un puente semántico entre la intención de búsqueda del lector y la solución que ofrece el libro.
     
-#Implicaciones para el Autor en el Mercado Actual
+# Implicaciones para el Autor en el Mercado Actual
 
 En el ecosistema actual de Amazon, la competencia no es contra otros autores, sino contra la  indiferencia del algoritmo . Si su libro no genera señales de relevancia inmediatas, Amazon lo enterrará bajo miles de novedades. Abordar la "razón real" de su falta de ventas no es opcional; es una estrategia de supervivencia.Ignorar este descubrimiento condena al autor a un ciclo de "publicar y rezar" que agota los recursos y la moral. Por el contrario, cuando un escritor asume la responsabilidad de este  diagnóstico clínico , su carrera deja de ser una lotería para convertirse en un proceso de negocio escalable. El impacto a largo plazo es la sostenibilidad: solo quienes entienden por qué fallan pueden construir un catálogo que genere ingresos pasivos de manera recurrente.
 
@@ -38,4 +38,4 @@ El éxito en Amazon KDP no es un evento fortuito, es la consecuencia lógica de 
 
 Para construir una web sin programar, compara [Website Maker](https://namecheap.pxf.io/c/4085667/4209325/5618?subId1=WEBSTIE%20MAKER&u=https%3A%2F%2Fwww.namecheap.com%2Fvisual%2Fsite-maker%2F). Para organizar el correo de tu dominio, consulta [Business Email](https://namecheap.pxf.io/c/4085667/4209325/5618?subId1=EMAIL&u=https%3A%2F%2Fwww.namecheap.com%2Fhosting%2Femail%2F%3Fpaid-plans). Comprueba las condiciones y precios vigentes antes de contratar.
 
-[![Business Email](/images/email.webp)](https://namecheap.pxf.io/c/4085667/4209325/5618?subId1=EMAIL&u=https%3A%2F%2Fwww.namecheap.com%2Fhosting%2Femail%2F%3Fpaid-plans)
+[![Business Email](/posts/images/email.webp)](https://namecheap.pxf.io/c/4085667/4209325/5618?subId1=EMAIL&u=https%3A%2F%2Fwww.namecheap.com%2Fhosting%2Femail%2F%3Fpaid-plans)
