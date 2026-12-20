@@ -38,4 +38,4 @@ El éxito en Amazon KDP no es un evento fortuito, es la consecuencia lógica de 
 
 Para construir una web sin programar, compara [Website Maker](https://namecheap.pxf.io/c/4085667/4209325/5618?subId1=WEBSTIE%20MAKER&u=https%3A%2F%2Fwww.namecheap.com%2Fvisual%2Fsite-maker%2F). Para organizar el correo de tu dominio, consulta [Business Email](https://namecheap.pxf.io/c/4085667/4209325/5618?subId1=EMAIL&u=https%3A%2F%2Fwww.namecheap.com%2Fhosting%2Femail%2F%3Fpaid-plans). Comprueba las condiciones y precios vigentes antes de contratar.
 
-[![Business Email](/posts/images/email.webp)](https://namecheap.pxf.io/c/4085667/4209325/5618?subId1=EMAIL&u=https%3A%2F%2Fwww.namecheap.com%2Fhosting%2Femail%2F%3Fpaid-plans)
+[![Business Email](/images/email.webp)](https://namecheap.pxf.io/c/4085667/4209325/5618?subId1=EMAIL&u=https%3A%2F%2Fwww.namecheap.com%2Fhosting%2Femail%2F%3Fpaid-plans)
