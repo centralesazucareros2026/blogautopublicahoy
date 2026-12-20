@@ -21,9 +21,9 @@ El error más costoso que observo en las auditorías de autores es la tendencia 
 
 El autor promedio sufre de lo que llamamos la  "ceguera del autor" . Es difícil ser juez y parte de una obra. Mientras el aficionado se refugia en la vertiente emocional de su libro, el estratega profesional entiende que en Amazon KDP un libro es, ante todo, un producto en una estantería competitiva.La transición de un escritor que "intenta vender" a un profesional que "domina el mercado" ocurre cuando se adopta una mentalidad de  diagnóstico de causa raíz :
 
-    • Del optimismo ciego al análisis de datos:  El profesional no "espera" que el libro venda; audita su  embudo de conversión  (impresiones vs. clics vs. ventas) para hallar el punto exacto de fuga.
-    • Validación de Product-Market Fit:  En lugar de escribir lo que le apetece y luego buscar a quién vendérselo, el estratega asegura que la  razón real  de la compra exista antes de escribir la primera palabra.
-    • Optimización de Metadatos Estratégicos:  No se trata de llenar campos de texto, sino de construir un puente semántico entre la intención de búsqueda del lector y la solución que ofrece el libro.
+1.- Del optimismo ciego al análisis de datos:  El profesional no "espera" que el libro venda; audita su  embudo de conversión  (impresiones vs. clics vs. ventas) para hallar el punto exacto de fuga.
+2.- Validación de Product-Market Fit:  En lugar de escribir lo que le apetece y luego buscar a quién vendérselo, el estratega asegura que la  razón real  de la compra exista antes de escribir la primera palabra.
+3.- Optimización de Metadatos Estratégicos:  No se trata de llenar campos de texto, sino de construir un puente semántico entre la intención de búsqueda del lector y la solución que ofrece el libro.
     
 #Implicaciones para el Autor en el Mercado Actual
 
@@ -38,4 +38,4 @@ El éxito en Amazon KDP no es un evento fortuito, es la consecuencia lógica de 
 
 Para construir una web sin programar, compara [Website Maker](https://namecheap.pxf.io/c/4085667/4209325/5618?subId1=WEBSTIE%20MAKER&u=https%3A%2F%2Fwww.namecheap.com%2Fvisual%2Fsite-maker%2F). Para organizar el correo de tu dominio, consulta [Business Email](https://namecheap.pxf.io/c/4085667/4209325/5618?subId1=EMAIL&u=https%3A%2F%2Fwww.namecheap.com%2Fhosting%2Femail%2F%3Fpaid-plans). Comprueba las condiciones y precios vigentes antes de contratar.
 
-[![Business Email](images/email.webp)](https://namecheap.pxf.io/c/4085667/4209325/5618?subId1=EMAIL&u=https%3A%2F%2Fwww.namecheap.com%2Fhosting%2Femail%2F%3Fpaid-plans)
+[![Business Email](/images/email.webp)](https://namecheap.pxf.io/c/4085667/4209325/5618?subId1=EMAIL&u=https%3A%2F%2Fwww.namecheap.com%2Fhosting%2Femail%2F%3Fpaid-plans)
