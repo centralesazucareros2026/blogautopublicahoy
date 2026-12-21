@@ -5,7 +5,7 @@ date: 2026-12-20
 excerpt: "Audiolibros, inteligencia artificial, venta directa y nuevas formas de encontrar lectores: diez tendencias que podrían transformar la autopublicación en 2027."
 categories: ["Industria editorial", "Autopublicación"]
 tags: ["2027", "tendencias editoriales", "audiolibros", "marketing editorial", "autores independientes", "inteligencia artificial"]
-# image: /assets/images/ARCHIVO-DE-PORTADA.webp
+image: /assets/images/10predicciones..jpg
 ---
 
 La autopublicación está entrando en una nueva etapa. Durante años, el principal desafío del escritor independiente consistió en convertir un manuscrito en un libro y ponerlo a la venta. Hoy, esas tareas son mucho más accesibles; la dificultad comienza después de publicar. ¿Cómo atraer lectores en un mercado cada vez más competitivo? ¿Cómo aprovechar la inteligencia artificial sin sacrificar la calidad? ¿Cómo generar ingresos sin depender de una sola plataforma? Las señales que deja 2026 permiten formular diez predicciones para el próximo año. No son garantías de éxito ni cambios confirmados para todas las plataformas, sino escenarios que pueden ayudar a los autores a prepararse con criterio.
