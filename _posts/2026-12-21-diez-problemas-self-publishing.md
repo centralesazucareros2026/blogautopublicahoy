@@ -7,7 +7,7 @@ excerpt: "De las bajas ventas y las campañas sin retorno a los ISBN, las reseñ
 categories: [Autopublicación]
 tags: [Self-Publishing, Amazon KDP, Marketing editorial, Autores independientes, Distribución, Edición]
 published: true
-# image: /assets/images/radar-self-publishing-2026-12-21.webp
+image: /assets/images/1visibilidad.jpg
 ---
 
 Publicar un libro es cada vez más accesible, pero convertir ese libro en una obra que encuentre a sus lectores, recupere los costos de producción y genere ingresos sostenibles sigue siendo uno de los mayores desafíos para los autores independientes. La verdadera dificultad del *self-publishing* no termina cuando el manuscrito llega a una plataforma: continúa con las decisiones de edición, diseño, promoción, distribución y gestión del catálogo.
