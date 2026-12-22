@@ -17,6 +17,7 @@ Entre el 15 y el 21 de diciembre de 2026, nuestro radar de autopublicación exam
 El orden es orientativo: refleja las señales encontradas en esta investigación, no una encuesta representativa del mercado mundial. Los testimonios individuales sirven para identificar dificultades concretas y formular preguntas útiles, pero no garantizan que todos los autores estén experimentando los mismos problemas.
 
 ## 1. Escasa visibilidad y dificultad para conseguir las primeras ventas
+![Visibilidad](/assets/images/1visibilidad.jpg)
 
 Uno de los problemas más repetidos esta semana fue la dificultad para conseguir que un libro llegue a sus lectores. En cinco conversaciones distintas, publicadas entre el 18 y el 21 de diciembre, varios autores preguntaron cómo atraer compradores o explicaron que sus esfuerzos promocionales no se traducían en la exposición esperada. En uno de los casos, una persona que llevaba dos años publicando y tenía siete novelas seguía sintiendo que su trabajo pasaba inadvertido, pese a haber invertido en edición, portadas y publicidad.
 
