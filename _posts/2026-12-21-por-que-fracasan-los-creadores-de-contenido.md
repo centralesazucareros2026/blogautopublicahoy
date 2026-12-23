@@ -7,6 +7,7 @@ excerpt: "El problema de muchos creadores no es el algoritmo, sino olvidar para 
 categories: [Creación de contenido]
 tags: [YouTube, Creadores de contenido, Audiencia, Marketing digital, Inteligencia artificial]
 published: true
+image: /assets/images/111.jpg
 ---
 
 Hoy conversaba con un amigo que vive en España y que no tiene ninguna relación profesional con la creación de contenido. Le pregunté por qué veía videos en YouTube y qué lo llevaba a seguir a determinados canales. Su respuesta fue tan sencilla que probablemente decepcionaría a muchos de los expertos que pasan horas explicándonos cómo dominar el algoritmo. Me respondió con una sola palabra: contenido.
