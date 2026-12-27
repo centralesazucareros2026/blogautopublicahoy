@@ -1,4 +1,3 @@
-# Cómo conseguí más de 8.000 seguidores en Facebook en seis días sin invertir en publicidad
 ---
 layout: post
 title: Cómo conseguí más de 8.000 seguidores en Facebook en seis días sin invertir en publicidad
