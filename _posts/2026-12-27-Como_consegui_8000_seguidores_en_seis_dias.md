@@ -1,4 +1,5 @@
 # Cómo conseguí más de 8.000 seguidores en Facebook en seis días sin invertir en publicidad
+image: /assets/images/8000.webp
 
 ![8.000 seguidores en 6 días, sin invertir en publicidad](/assets/images/8000.webp)
 
