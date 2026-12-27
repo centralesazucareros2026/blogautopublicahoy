@@ -1,6 +1,6 @@
 # Cómo conseguí más de 8.000 seguidores en Facebook en seis días sin invertir en publicidad
 
-![8.000 seguidores en 6 días, sin invertir en publicidad](/assets/images/8000.webp8000.webp)
+![8.000 seguidores en 6 días, sin invertir en publicidad](/assets/images/8000.webp)
 
 El 21 de diciembre de 2026 decidí realizar un pequeño experimento con los videos de un amigo que vive en España, dedicado a divulgar la historia del arte. Después de observar su trabajo, llegué a la conclusión de que sus producciones tenían potencial para alcanzar una audiencia mucho mayor que la que estaban consiguiendo en YouTube. Creé entonces un espacio dedicado a la divulgación artística y comencé a publicar algunos de sus videos completos, sin modificar su contenido, contratar publicidad ni recurrir a estrategias complicadas de marketing. Mi intención era demostrarle que el rendimiento de un video en determinada plataforma no necesariamente refleja su calidad ni su capacidad para despertar el interés de miles de personas.
 
