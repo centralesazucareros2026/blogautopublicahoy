@@ -1,9 +1,10 @@
 ---
-title: "19 estrategias de negocio para escritores independientes en 2027: más allá de Amazon KDP"
-description: "19 estrategias de negocio para escritores independientes en 2027: más allá de Amazon KDP
-categories: ["inteligencia artificial"]
+layout: post
+title: 19 estrategias de negocio para escritores independientes en 2027: más allá de Amazon KDP
+description: 19 estrategias de negocio para escritores independientes en 2027: más allá de Amazon KDP
+categories: [inteligencia artificial]
 image: /assets/images/19estrategias.webp
-image_alt: "19 usos de la ia"
+image_alt: 19 usos de la ia
 
 ---
 
